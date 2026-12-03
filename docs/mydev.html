@@ -21,7 +21,7 @@
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -107,7 +107,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   <!--radix_placeholder_rmarkdown_metadata-->
 
   <script type="text/json" id="radix-rmarkdown-metadata">
-  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","listing"]}},"value":[{"type":"character","attributes":{},"value":["My Developments"]},{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["posts"]}},"value":[{"type":"character","attributes":{},"value":["2022-03-13-introduce-pps","2022-03-02-apt-api","2022-03-01-open-api","2021-10-19-includehtml","2021-10-10-introduce_bitstat","2021-08-04-dlookr_report","2021-02-07-optimal_binning","2020-03-27-r-alookr","2020-02-26-R_web_application","2018-07-22-dlookr","2018-05-12-r-dlookr","2018-05-07-r-vignette03.ko","2018-05-07-r-vignette02.ko","2018-05-07-r-vignette01.ko"]}]}]}
+  {"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["title","listing"]}},"value":[{"type":"character","attributes":{},"value":["My Developments"]},{"type":"list","attributes":{"names":{"type":"character","attributes":{},"value":["posts"]}},"value":[{"type":"character","attributes":{},"value":["2026-12-01-dart-retirement-pension","2022-03-13-introduce-pps","2022-03-02-apt-api","2022-03-01-open-api","2021-10-19-includehtml","2021-10-10-introduce_bitstat","2021-08-04-dlookr_report","2021-02-07-optimal_binning","2020-03-27-r-alookr","2020-02-26-R_web_application","2018-07-22-dlookr","2018-05-12-r-dlookr","2018-05-07-r-vignette03.ko","2018-05-07-r-vignette02.ko","2018-05-07-r-vignette01.ko"]}]}]}
   </script>
   <!--/radix_placeholder_rmarkdown_metadata-->
   <!--radix_placeholder_navigation_in_header-->
@@ -455,8 +455,8 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
   </style>
 
   <script src="site_libs/jquery-3.6.0/jquery-3.6.0.min.js"></script>
-  <link href="site_libs/font-awesome-6.4.0/css/all.min.css" rel="stylesheet"/>
-  <link href="site_libs/font-awesome-6.4.0/css/v4-shims.min.css" rel="stylesheet"/>
+  <link href="site_libs/font-awesome-6.5.2/css/all.min.css" rel="stylesheet"/>
+  <link href="site_libs/font-awesome-6.5.2/css/v4-shims.min.css" rel="stylesheet"/>
   <script src="site_libs/headroom-0.9.4/headroom.min.js"></script>
   <script src="site_libs/autocomplete-0.37.1/autocomplete.min.js"></script>
   <script src="site_libs/fuse-6.4.1/fuse.min.js"></script>
@@ -2510,7 +2510,7 @@ code span.wa { color: #5e5e5e; font-style: italic; } /* Warning */
     color: var(--hover-color, white);
   }</style>
   <!--/radix_placeholder_distill-->
-  <script src="site_libs/header-attrs-2.23/header-attrs.js"></script>
+  <script src="site_libs/header-attrs-2.29/header-attrs.js"></script>
   <script src="site_libs/popper-2.6.0/popper.min.js"></script>
   <link href="site_libs/tippy-6.2.7/tippy.css" rel="stylesheet" />
   <link href="site_libs/tippy-6.2.7/tippy-light-border.css" rel="stylesheet" />
@@ -2699,6 +2699,28 @@ function init_posts_list() {
 <div class="posts-container posts-with-sidebar posts-apply-limit l-screen-inset">
 <div class="posts-list">
 <h1 class="posts-list-caption" data-caption="My Developments">My Developments</h1>
+<a href="posts/2026-12-01-dart-retirement-pension/" class="post-preview">
+<script class="post-metadata" type="text/json">{"categories":["Open API","OpenDART","Data acquisition","퇴직연금"]}</script>
+<div class="metadata">
+<div class="publishedDate">Dec. 1, 2026</div>
+<div class="dt-authors">
+<div class="dt-author">유충현</div>
+</div>
+</div>
+<div class="thumbnail">
+<img src="posts/2026-12-01-dart-retirement-pension/img/title.png"/>
+</div>
+<div class="description">
+<h2>감사보고서 주석으로 퇴직연금 시장 읽기</h2>
+<div class="dt-tags">
+<div class="dt-tag">Open API</div>
+<div class="dt-tag">OpenDART</div>
+<div class="dt-tag">Data acquisition</div>
+<div class="dt-tag">퇴직연금</div>
+</div>
+<p>외부감사 법인 3만 7천여 곳의 감사보고서 퇴직급여 주석을 OpenDART로 수집해 자동 추출하고, 국민연금·공정위·정부 인증기업 공공데이터와 엮어 퇴직연금 시장을 회사 단위로 들여다본 PoC를 정리합니다.</p>
+</div>
+</a>
 <a href="posts/2022-03-02-apt-api/" class="post-preview">
 <script class="post-metadata" type="text/json">{"categories":["Open API","XML","Data acquisition"]}</script>
 <div class="metadata">
@@ -2788,7 +2810,7 @@ function init_posts_list() {
 </div>
 </div>
 <div class="thumbnail">
-<img src="posts/2021-08-04-dlookr_report/img/diag_web_title.jpg"/>
+<img data-src="posts/2021-08-04-dlookr_report/img/diag_web_title.jpg"/>
 </div>
 <div class="description">
 <h2>dlookr과 데이터분석 리포트</h2>
@@ -2957,15 +2979,23 @@ function init_posts_list() {
 <ul>
 <li>
 <a href="#category:Articles">Articles</a>
-<span class="category-count">(13)</span>
+<span class="category-count">(14)</span>
+</li>
+<li>
+<a href="#category:퇴직연금">퇴직연금</a>
+<span class="category-count">(1)</span>
 </li>
 <li>
 <a href="#category:Data_acquisition">Data acquisition</a>
-<span class="category-count">(2)</span>
+<span class="category-count">(3)</span>
 </li>
 <li>
 <a href="#category:Open_API">Open API</a>
-<span class="category-count">(2)</span>
+<span class="category-count">(3)</span>
+</li>
+<li>
+<a href="#category:OpenDART">OpenDART</a>
+<span class="category-count">(1)</span>
 </li>
 <li>
 <a href="#category:R_Analytics">R Analytics</a>

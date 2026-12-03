@@ -7,7 +7,20 @@
     <description>Dataholic
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>2023-02-04</lastBuildDate>
+    <lastBuildDate>2026-11-30</lastBuildDate>
+    <item>
+      <title>감사보고서 주석으로 퇴직연금 시장 읽기</title>
+      <dc:creator>유충현</dc:creator>
+      <link>https://choonghyunryu.github.io/posts/2026-12-01-dart-retirement-pension</link>
+      <description>외부감사 법인 3만 7천여 곳의 감사보고서 퇴직급여 주석을 OpenDART로 수집해 자동 추출하고, 국민연금·공정위·정부 인증기업 공공데이터와 엮어 퇴직연금 시장을 회사 단위로 들여다본 PoC를 정리합니다.</description>
+      <category>Open API</category>
+      <category>OpenDART</category>
+      <category>Data acquisition</category>
+      <category>퇴직연금</category>
+      <guid>https://choonghyunryu.github.io/posts/2026-12-01-dart-retirement-pension</guid>
+      <pubDate>2026-11-30</pubDate>
+      <media:content url="https://choonghyunryu.github.io/posts/2026-12-01-dart-retirement-pension/img/title.png" medium="image" type="image/png" width="1600" height="900"/>
+    </item>
     <item>
       <title>장강의 뒷물이 앞물을 밀어내며 흐르고</title>
       <dc:creator>유충현</dc:creator>
