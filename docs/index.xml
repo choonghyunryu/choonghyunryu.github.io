@@ -7,7 +7,20 @@
     <description>Dataholic
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>2026-11-30</lastBuildDate>
+    <lastBuildDate>2026-12-05</lastBuildDate>
+    <item>
+      <title>R Shiny 앱을 웹 애플리케이션으로: CDP Workbench</title>
+      <dc:creator>유충현</dc:creator>
+      <link>https://choonghyunryu.github.io/posts/2026-12-06-cdp-workbench</link>
+      <description>R Shiny로 만들었던 고객 데이터 플랫폼(CDP) 분석 앱을 FastAPI, React, PostgreSQL 웹 애플리케이션으로 옮기고, 로그인과 권한, WYSIWYG 리포트 편집기, 리포트 AI 해석까지 더한 CDP Workbench를 소개합니다.</description>
+      <category>Shiny</category>
+      <category>Web application</category>
+      <category>CDP</category>
+      <category>AI</category>
+      <guid>https://choonghyunryu.github.io/posts/2026-12-06-cdp-workbench</guid>
+      <pubDate>2026-12-05</pubDate>
+      <media:content url="https://choonghyunryu.github.io/posts/2026-12-06-cdp-workbench/img/analysis-profile.png" medium="image" type="image/png" width="1440" height="1646"/>
+    </item>
     <item>
       <title>감사보고서 주석으로 퇴직연금 시장 읽기</title>
       <dc:creator>유충현</dc:creator>
@@ -18,7 +31,7 @@
       <category>Data acquisition</category>
       <category>퇴직연금</category>
       <guid>https://choonghyunryu.github.io/posts/2026-12-01-dart-retirement-pension</guid>
-      <pubDate>2026-11-30</pubDate>
+      <pubDate>2026-12-01</pubDate>
       <media:content url="https://choonghyunryu.github.io/posts/2026-12-01-dart-retirement-pension/img/title.png" medium="image" type="image/png" width="1600" height="900"/>
     </item>
     <item>
