@@ -12,7 +12,7 @@
       <title>R Shiny 앱을 웹 애플리케이션으로: CDP Workbench</title>
       <dc:creator>유충현</dc:creator>
       <link>https://choonghyunryu.github.io/posts/2026-12-06-cdp-workbench</link>
-      <description>R Shiny로 만들었던 고객 데이터 플랫폼(CDP) 분석 앱을 FastAPI, React, PostgreSQL 웹 애플리케이션으로 옮기고, 로그인과 권한, WYSIWYG 리포트 편집기, 리포트 AI 해석까지 더한 CDP Workbench를 소개합니다.</description>
+      <description>R Shiny로 만들었던 고객 데이터 플랫폼(CDP) 분석 앱을 FastAPI, React, PostgreSQL 웹 애플리케이션으로 옮기고, 로그인과 권한, WYSIWYG 리포트 편집기, 리포트 AI 해석, 자연어로 묻는 AI 질의 분석까지 더한 CDP Workbench를 소개합니다.</description>
       <category>Shiny</category>
       <category>Web application</category>
       <category>CDP</category>
