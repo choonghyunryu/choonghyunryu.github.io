@@ -20,9 +20,8 @@
 
 <style type="text/css">code{white-space: pre;}</style>
 <style type="text/css" data-origin="pandoc">
-html { -webkit-text-size-adjust: 100%; }
 pre > code.sourceCode { white-space: pre; position: relative; }
-pre > code.sourceCode > span { display: inline-block; line-height: 1.25; }
+pre > code.sourceCode > span { line-height: 1.25; }
 pre > code.sourceCode > span:empty { height: 1.2em; }
 .sourceCode { overflow: visible; }
 code.sourceCode > span { color: inherit; text-decoration: inherit; }
@@ -2636,21 +2635,9 @@ gtag('config', 'UA-118779401-1');
 <li><a href="#주요-화면" id="toc-주요-화면">주요 화면</a></li>
 </ul></li>
 <li><a href="#둘러보기" id="toc-둘러보기">둘러보기</a></li>
-<li><a href="#맺음말" id="toc-맺음말">맺음말</a></li>
 </ul>
 </nav>
 </div>
-<!--
-[초벌 메모 — 게시 전 삭제]
-- 추측한 부분: 제목, description, 날짜(2026-12-20 = 초벌 작성일), 슬러그(udsm), categories,
-  affiliation(기존 포스트 그대로 복사). 모두 바꿔도 됩니다.
-- 내용 출처: 12_UDSM 의 네 저장소 README, portal 의 index.qmd·about.qmd·experience.qmd,
-  application 의 library/README.md, document/cli-demo-scenario.md, web-demo-scenario.md.
-- 수치(단어 4,194건, 검증 규칙 104개, 메타테이블 14종 등)는 2026-12-20 기준 README 에서 옮겼습니다.
-  검증 규칙 수는 README 표의 규칙 수를 더한 값입니다.
-- 그림: application/document 의 매뉴얼 그림과 앱 화면 캡처를 img/로 복사했습니다.
-- 웹 애플리케이션의 운영 주소(Railway)는 넣지 않았습니다. 공개할 생각이면 추가하세요.
--->
 <div class="layout-chunk" data-layout="l-body">
 <p><img src="img/lib-overview.png" width="100%" style="display: block; margin: auto;" /></p>
 </div>
@@ -2802,8 +2789,8 @@ gtag('config', 'UA-118779401-1');
 <h3 id="표준용어-추천">표준용어 추천</h3>
 <p>표준용어는 <code>주제어 + 수식어* + 분류어</code> 구조입니다. 한글 용어명을 표준단어로 쪼갤 수만 있으면 물리명, 영문명, 도메인은 기계적으로 따라 나옵니다.</p>
 <pre><code>&quot;고객주문일자&quot;
-  → 분해: 고객(CUST) + 주문(ORD) + 일자(DT)
-  → 물리명: CUST_ORD_DT
+  → 분해: 고객(CUST) + 주문(ORDR) + 일자(YMD)
+  → 물리명: CUST_ORDR_YMD
   → 영문명: Customer Order Date
   → 표준도메인: 일자의 도메인분류(연월일) → 연월일C8</code></pre>
 <div class="sourceCode" id="cb3"><pre class="sourceCode bash"><code class="sourceCode bash"><span id="cb3-1"><a href="#cb3-1" aria-hidden="true" tabindex="-1"></a><span class="ex">udsm</span> suggest 고객여신금액 <span class="at">--from-db</span></span></code></pre></div>
@@ -2940,9 +2927,6 @@ Figure 2: 구축 작업 순서
 <li>데이터 표준화 방법론 소개서: <a href="https://choonghyunryu.github.io/data-standardization-book/" class="uri">https://choonghyunryu.github.io/data-standardization-book/</a></li>
 <li>데이터 표준화 지식 베이스: <a href="https://choonghyunryu.github.io/data-standardization-website/" class="uri">https://choonghyunryu.github.io/data-standardization-website/</a></li>
 </ul>
-<h2 id="맺음말">맺음말</h2>
-<!-- TODO: 저자의 소감으로 채워 주세요. 아래는 예시입니다. -->
-<p>데이터 표준화는 문서를 잘 만드는 것만으로는 지켜지지 않습니다. 표준은 사람이 정하지만, 지켜졌는지 확인하는 일은 반복적이고 지루해서 결국 빠지기 쉽습니다. UDSM은 방법론이 정한 규칙을 라이브러리가 실행하고, 그 라이브러리를 웹 애플리케이션이 감싸고, 그 모든 것을 다시 방법론으로 모델링하는 구조로 이 간극을 메우려 했습니다. 아직 0.9 버전이라 다듬을 곳이 많습니다. 방법론 적용, 교육, 피드백은 포털의 GitHub Issues로 언제든 알려 주세요.</p>
 <div class="sourceCode" id="cb7"><pre class="sourceCode r distill-force-highlighting-css"><code class="sourceCode r"></code></pre></div>
 <!--radix_placeholder_article_footer-->
 <div class="article-footer">
