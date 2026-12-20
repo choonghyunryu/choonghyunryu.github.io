@@ -7,7 +7,20 @@
     <description>Dataholic
 </description>
     <generator>Distill</generator>
-    <lastBuildDate>2026-12-06</lastBuildDate>
+    <lastBuildDate>2026-12-19</lastBuildDate>
+    <item>
+      <title>데이터 표준화 방법론 에코시스템, UDSM</title>
+      <dc:creator>유충현</dc:creator>
+      <link>https://choonghyunryu.github.io/posts/2026-12-20-udsm</link>
+      <description>데이터 모델링, 메타데이터 관리, 데이터 품질관리를 하나의 기준으로 묶은 데이터 표준화 방법론 UDSM(Unified Data Standardization Methodology)과, 방법론을 그대로 코드로 옮긴 파이썬 라이브러리 udsm, 웹 애플리케이션, 방법론 포털과 도서까지 UDSM 에코시스템을 소개합니다.</description>
+      <category>Data standardization</category>
+      <category>Metadata</category>
+      <category>Python</category>
+      <category>Web application</category>
+      <guid>https://choonghyunryu.github.io/posts/2026-12-20-udsm</guid>
+      <pubDate>2026-12-19</pubDate>
+      <media:content url="https://choonghyunryu.github.io/posts/2026-12-20-udsm/img/lib-overview.png" medium="image" type="image/png" width="2700" height="1290"/>
+    </item>
     <item>
       <title>R Shiny 앱을 웹 애플리케이션으로: CDP Workbench</title>
       <dc:creator>유충현</dc:creator>
